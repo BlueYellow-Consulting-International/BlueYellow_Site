@@ -218,3 +218,49 @@ body .o-dropdown--menu .dropdown-item:focus {
     background: #2d313b !important;
     color: #f7f8fb !important;
 }
+
+/* PREMIUM DARK GLASS - TOP NAVBAR */
+body header nav.o_main_navbar { background: linear-gradient(110deg, rgba(55, 60, 70, 0.98), rgba(25, 29, 39, 0.99)) !important; border-bottom: 1px solid rgba(105, 165, 225, 0.28) !important; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.28), 0 1px 0 rgba(120, 180, 255, 0.08) !important; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+body nav.o_main_navbar > a.o_navbar_apps_menu, body nav.o_main_navbar > a.web_theme_menu_icon, body nav.o_main_navbar > .o_menu_brand, body nav.o_main_navbar .o_menu_sections > *, body nav.o_main_navbar .o_menu_systray > * > a, body nav.o_main_navbar .o_menu_systray > * > button { background: transparent !important; background-color: transparent !important; border-color: transparent !important; color: #e5edf9 !important; transition: background-color .2s ease, color .2s ease, box-shadow .2s ease !important; }
+body nav.o_main_navbar .o_menu_sections .o_nav_entry:hover, body nav.o_main_navbar .o_menu_sections .o_nav_entry:focus, body nav.o_main_navbar .o_menu_sections .o_nav_entry.active, body nav.o_main_navbar .o_menu_sections .show .dropdown-toggle, body nav.o_main_navbar > a.o_navbar_apps_menu:hover, body nav.o_main_navbar > a.web_theme_menu_icon:hover, body nav.o_main_navbar .o_menu_systray > * > a:hover, body nav.o_main_navbar .o_menu_systray > * > button:hover { background: rgba(77, 145, 220, 0.16) !important; background-color: rgba(77, 145, 220, 0.16) !important; color: #ffffff !important; box-shadow: inset 0 0 0 1px rgba(105, 175, 255, 0.12) !important; }
+body nav.o_main_navbar .o_menu_sections .o_nav_entry.active { box-shadow: inset 0 -2px 0 #55b8ff !important; }
+body nav.o_main_navbar .o_menu_systray { background: transparent !important; }
+
+/* PREMIUM NAVBAR - ACTIVE AND HOVER POLISH */
+body .o_web_client nav.o_main_navbar .o_menu_sections .o_nav_entry, body .o_web_client nav.o_main_navbar .o_menu_sections .dropdown-toggle { border-radius: 9px !important; margin: 0 3px !important; padding-left: 11px !important; padding-right: 11px !important; transition: background-color .22s ease, color .22s ease, box-shadow .22s ease, transform .22s ease !important; }
+body .o_web_client nav.o_main_navbar .o_menu_sections .o_nav_entry:hover, body .o_web_client nav.o_main_navbar .o_menu_sections .dropdown-toggle:hover { background: rgba(77, 145, 220, 0.17) !important; color: #ffffff !important; box-shadow: inset 0 0 0 1px rgba(105, 175, 255, 0.18), 0 0 12px rgba(47, 128, 237, 0.10) !important; }
+body .o_web_client nav.o_main_navbar .o_menu_sections .o_nav_entry.active, body .o_web_client nav.o_main_navbar .o_menu_sections .dropdown-toggle[aria-expanded='true'] { background: rgba(77, 145, 220, 0.20) !important; color: #ffffff !important; box-shadow: inset 0 -2px 0 #55b8ff, inset 0 0 0 1px rgba(105, 175, 255, 0.20), 0 0 14px rgba(47, 128, 237, 0.13) !important; }
+
+
+/* PREMIUM DARK GLASS - DROPDOWN MENUS */
+body .o_web_client .o-dropdown--menu, body .o_web_client .dropdown-menu, body > .o-dropdown--menu, body > .dropdown-menu { background: linear-gradient(145deg, rgba(29, 39, 57, 0.98), rgba(13, 20, 33, 0.99)) !important; background-color: #172235 !important; border: 1px solid rgba(115, 169, 225, 0.28) !important; border-radius: 12px !important; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42), 0 0 18px rgba(47, 128, 237, 0.08) !important; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); padding: 6px !important; color: #e5edf9 !important; }
+body .o_web_client .o-dropdown--menu .dropdown-item, body .o_web_client .dropdown-menu .dropdown-item, body > .o-dropdown--menu .dropdown-item, body > .dropdown-menu .dropdown-item { color: #dce6f5 !important; border-radius: 8px !important; transition: background-color .18s ease, color .18s ease, box-shadow .18s ease !important; }
+body .o_web_client .o-dropdown--menu .dropdown-item:hover, body .o_web_client .o-dropdown--menu .dropdown-item:focus, body .o_web_client .dropdown-menu .dropdown-item:hover, body .o_web_client .dropdown-menu .dropdown-item:focus, body > .o-dropdown--menu .dropdown-item:hover, body > .dropdown-menu .dropdown-item:hover { background: rgba(77, 145, 220, 0.19) !important; color: #ffffff !important; box-shadow: inset 0 0 0 1px rgba(105, 175, 255, 0.13) !important; }
+
+/* COMPACT NAVBAR */
+body .o_web_client nav.o_main_navbar .o_menu_sections .o_nav_entry, body .o_web_client nav.o_main_navbar .o_menu_sections .dropdown-toggle { padding-top: 4px !important; padding-bottom: 4px !important; }
+
+/* NAVBAR MENU FIT FIX */
+body.o_web_client .o_main_navbar .o_menu_brand, body.o_web_client .o_main_navbar .o_menu_sections .dropdown-toggle { display: inline-flex !important; flex: 0 0 auto !important; align-items: center !important; white-space: nowrap !important; width: auto !important; min-width: max-content !important; padding-left: 9px !important; padding-right: 9px !important; margin: 0 !important; font-size: 14px !important; }
+body.o_web_client .o_main_navbar .o_menu_sections { display: flex !important; flex-wrap: nowrap !important; align-items: center !important; min-width: 0 !important; gap: 4px !important; overflow: visible !important; }
+
+/* NAVBAR CONTACTS AND CONFIGURATION ALIGNMENT */
+body.o_web_client .o_main_navbar { display: flex !important; align-items: center !important; min-height: 46px !important; height: 46px !important; overflow: visible !important; }
+body.o_web_client .o_main_navbar .o_menu_brand, body.o_web_client .o_main_navbar .o_menu_sections .dropdown-toggle { display: inline-flex !important; align-items: center !important; justify-content: center !important; height: 38px !important; min-height: 38px !important; padding: 0 12px !important; margin: 0 3px !important; border-radius: 8px !important; line-height: 1 !important; white-space: nowrap !important; box-sizing: border-box !important; }
+body.o_web_client .o_main_navbar .o_menu_brand { background: transparent !important; color: #dce8f8 !important; }
+body.o_web_client .o_main_navbar .o_menu_brand:hover, body.o_web_client .o_main_navbar .o_menu_sections .dropdown-toggle:hover { background: rgba(64,145,220,.16) !important; color: #70bdff !important; }
+body.o_web_client .o_main_navbar .o_menu_sections .dropdown-toggle { color: #dce8f8 !important; }
+body.o_web_client .o_main_navbar .o_menu_sections { align-items: center !important; height: 46px !important; min-height: 46px !important; gap: 3px !important; }
+
+/* NAVBAR OVERFLOW FIX */
+body.o_web_client .o_main_navbar { display:flex !important; flex-wrap:nowrap !important; }
+body.o_web_client .o_main_navbar .o_menu_sections { flex:1 1 auto !important; min-width:0 !important; overflow-x:auto !important; overflow-y:hidden !important; scrollbar-width:none !important; }
+body.o_web_client .o_main_navbar .o_menu_sections::-webkit-scrollbar { display:none !important; }
+body.o_web_client .o_main_navbar .o_menu_sections > * { flex:0 0 auto !important; }
+body.o_web_client .o_main_navbar .o_menu_systray { flex:0 0 auto !important; margin-left:auto !important; }
+
+/* VISIBLE NAVBAR SCROLLBAR */
+body.o_web_client .o_main_navbar .o_menu_sections { scrollbar-width:thin !important; scrollbar-color: #579bd8 #172a42 !important; }
+body.o_web_client .o_main_navbar .o_menu_sections::-webkit-scrollbar { display:block !important; height:5px !important; }
+body.o_web_client .o_main_navbar .o_menu_sections::-webkit-scrollbar-track { background:#172a42 !important; border-radius:5px !important; }
+body.o_web_client .o_main_navbar .o_menu_sections::-webkit-scrollbar-thumb { background:#579bd8 !important; border-radius:5px !important; }

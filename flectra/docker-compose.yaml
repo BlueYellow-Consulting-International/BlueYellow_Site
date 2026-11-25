@@ -1,4 +1,4 @@
-services:
+﻿services:
   postgres:
     image: postgres:14
     env_file: .env
@@ -38,7 +38,7 @@ services:
       FLECTRA_PROXY_MODE: "${FLECTRA_PROXY_MODE:-0}"
       FLECTRA_WEB_BASE_URL: "${FLECTRA_WEB_BASE_URL:-}"
     ports:
-      - "7073:7073"
+      - "${FLECTRA_HOST_PORT:-7075}:7073"
     volumes:
       - ./flectra.conf:/etc/flectra/flectra.conf:ro
       - ./addons:/mnt/extra-addons
@@ -47,4 +47,5 @@ networks:
   default:
     name: docker_default
     external: true
+
 

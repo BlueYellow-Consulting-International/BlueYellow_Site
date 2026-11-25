@@ -199,3 +199,43 @@ body .o_web_client .o_main_navbar .o_menu_sections .show .dropdown-toggle {
     border-color: var(--by-admin-blue) !important;
     box-shadow: inset 0 -1px 0 var(--by-admin-blue) !important;
 }
+
+/* PREMIUM DARK GLASS - SPREADSHEET DASHBOARD */
+.o_spreadsheet_dashboard_action { background: #0b1423 !important; color: #e5edf9 !important; }
+.o_spreadsheet_dashboard_action .o-spreadsheet { background: #0b1423 !important; }
+.o_spreadsheet_dashboard_action .o-grid { background: linear-gradient(145deg,#172a42,#0d192b) !important; }
+.o_spreadsheet_dashboard_action canvas.o-figure-canvas { background-color: transparent !important; }
+/* DASHBOARD DARK SIDEBAR */ .o_spreadsheet_dashboard_action .o_dashboard_sidebar, .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_sidebar { background: #101d30 !important; color: #dce8f8 !important; border-right: 1px solid rgba(91,163,239,.25) !important; } .o_spreadsheet_dashboard_action .o_dashboard_sidebar *, .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_sidebar * { color: #dce8f8 !important; } .o_spreadsheet_dashboard_action .o_dashboard_sidebar .active, .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_sidebar .active { background: #23466b !important; border-radius: 7px !important; }
+/* DASHBOARD SEARCH PANEL PREMIUM GLASS */ .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_search_panel { background: linear-gradient(180deg,#14263d,#0d192b) !important; color:#dce8f8 !important; border-right:1px solid rgba(91,163,239,.3) !important; } .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_search_panel .o_search_panel_section_header { color:#8fb9e8 !important; font-weight:700 !important; } .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_search_panel .o_search_panel_category_value { background:transparent !important; color:#dce8f8 !important; border-radius:7px !important; margin:2px 6px 2px 0 !important; } .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_search_panel .o_search_panel_category_value.active { background:linear-gradient(90deg,#245486,#193957) !important; color:#fff !important; box-shadow:inset 3px 0 #65b5ff !important; } .o_spreadsheet_dashboard_action .o_spreadsheet_dashboard_search_panel .o_search_panel_category_value:hover { background:rgba(67,139,207,.2) !important; color:#fff !important; }
+/* PREMIUM DARK GLASS - SPREADSHEET INTERNAL ELEMENTS */
+.o_spreadsheet_dashboard_action .o-spreadsheet {
+    color: #e5edf9 !important;
+
+    .o-spreadsheet-topbar,
+    .o-filter-menu,
+    .o-composer,
+    .o-selection-statistic {
+        background: #14263d !important;
+        color: #e5edf9 !important;
+        border-color: rgba(91, 163, 239, 0.25) !important;
+    }
+
+    .o_multi_record_selector .badge {
+        background: #245486 !important;
+        color: #ffffff !important;
+    }
+
+    .o_model_field_selector_chain_part,
+    .o_read_mode .o_tree_editor_condition {
+        background: #172a42 !important;
+        color: #dce8f8 !important;
+        border-color: rgba(91, 163, 239, 0.3) !important;
+    }
+
+    input,
+    .o_input {
+        background: #172a42 !important;
+        color: #e5edf9 !important;
+        border-color: rgba(91, 163, 239, 0.3) !important;
+    }
+}

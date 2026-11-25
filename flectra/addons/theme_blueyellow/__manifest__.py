@@ -4,14 +4,21 @@
     "summary": "Blue and yellow branding for the website frontend.",
     "version": "3.0.1.4.9",
     "category": "Theme/Website",
-    "depends": ["website", "web_flectra"],
+    "depends": ["website", "web_flectra", "spreadsheet"],
     "post_init_hook": "post_init_hook",
+    "data": [
+        "views/mobile_language_selector.xml",
+    ],
     "assets": {
+        "spreadsheet.o_spreadsheet": [
+            "theme_blueyellow/static/src/js/dashboard_spreadsheet_theme.js",
+        ],
         "web.assets_backend": [
             "theme_blueyellow/static/src/scss/backend.scss",
         ],
         "web.assets_frontend": [
             "theme_blueyellow/static/src/scss/theme.scss",
+            "theme_blueyellow/static/src/scss/nextjs_refinement.scss",
         ],
         "web.assets_web": [
             (
@@ -55,3 +62,8 @@
     "application": False,
     "license": "LGPL-3",
 }
+
+
+
+
+

@@ -1,0 +1,25 @@
+<flectra>
+    <template id="mobile_language_selector_header"
+              inherit_id="website.template_header_mobile"
+              name="Mobile Header Language Selector">
+        <xpath expr="//ul[contains(@class, 'o_header_mobile_buttons_wrap')]/li[1]" position="before">
+            <t t-set="codes" t-value="True"/>
+            <t t-set="no_text" t-value="True"/>
+            <t t-call="website.placeholder_header_language_selector">
+                <t t-set="_btn_class" t-valuef="btn btn-sm border-0 px-2 sc-mobile-language-button"/>
+                <t t-set="_div_classes" t-valuef="dropdown"/>
+                <t t-set="_dropdown_menu_class" t-valuef="dropdown-menu dropdown-menu-end"/>
+            </t>
+        </xpath>
+    </template>
+    <template id="mobile_language_selector_ua_code"
+              inherit_id="website.language_selector"
+              name="UA language code">
+        <xpath expr="//button/span[@t-elif]" position="attributes">
+            <attribute name="t-esc">"UA" if active_lang[0] == "uk_UA" else active_lang[1].split("_").pop(0).upper()</attribute>
+        </xpath>
+        <xpath expr="//a/span[@t-elif]" position="attributes">
+            <attribute name="t-esc">"UA" if lg[0] == "uk_UA" else lg[1].split("_").pop(0).upper()</attribute>
+        </xpath>
+    </template>
+</flectra>

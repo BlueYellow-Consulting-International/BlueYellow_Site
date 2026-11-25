@@ -17,3 +17,32 @@ body.home_menu_page .o_apps_container .o_app.o_app--drag-over {
     outline-offset: 4px;
     border-radius: 8px;
 }
+
+/* SMART CONSULTING - PREMIUM APPS */
+body.home_menu_page .o_apps_container .o_app.o_app--reorderable { background: linear-gradient(145deg, #172b4d 0%, #0b1730 100%) !important; border: 1px solid rgba(120, 170, 230, 0.22) !important; border-radius: 18px !important; padding: 18px 14px !important; box-shadow: 0 8px 24px rgba(4, 16, 38, 0.22) !important; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease !important; }
+body.home_menu_page .o_apps_container .o_app.o_app--reorderable:hover { transform: translateY(-5px); border-color: rgba(90, 170, 255, 0.65) !important; box-shadow: 0 14px 32px rgba(4, 16, 38, 0.34), 0 0 18px rgba(47, 128, 237, 0.16) !important; }
+body.home_menu_page .o_apps_container .o_app_icon { border-radius: 15px !important; transition: transform .25s ease, filter .25s ease !important; }
+body.home_menu_page .o_apps_container .o_app.o_app--reorderable:hover .o_app_icon { transform: scale(1.06); filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.22)); }
+body.home_menu_page .o_apps_container .o_app_name { color: #f4f7ff !important; font-weight: 600 !important; letter-spacing: .2px; }
+
+
+/* PREMIUM APPS - FIX CARD LAYOUT */
+body.home_menu_page .o_apps_container .o_app.o_app--reorderable { display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: flex-start !important; gap: 8px !important; height: 146px !important; min-height: 146px !important; box-sizing: border-box !important; padding: 14px 10px 10px !important; }
+body.home_menu_page .o_apps_container .o_app_icon { display: block !important; width: 80px !important; height: 80px !important; max-width: 80px !important; object-fit: contain !important; flex: 0 0 80px !important; margin: 0 !important; }
+body.home_menu_page .o_apps_container .o_app_name { display: block !important; width: 100% !important; max-width: 100% !important; min-height: 30px !important; color: #f4f7ff !important; font-size: 13px !important; line-height: 1.25 !important; text-align: center !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; margin: 0 !important; }
+
+
+/* PREMIUM GLASS - REMOVE APP ICON WHITE BACKGROUND */
+body.home_menu_page .o_apps_container .o_app_icon { background: transparent !important; background-color: transparent !important; background-image: none !important; box-shadow: none !important; }
+
+/* RESTORE PREMIUM DARK HOME BACKGROUND */
+body.home_menu_page { background: radial-gradient(ellipse at 50% 0%, #172b4d 0%, #0b1424 55%, #070d18 100%) !important; background-attachment: fixed !important; }
+body.home_menu_page .o_web_client, body.home_menu_page .o_action_manager, body.home_menu_page .o_home_menu { background: transparent !important; }
+body.home_menu_page .o_apps_container .o_app { background: linear-gradient(145deg, #172b4d 0%, #0b1730 100%) !important; border: 1px solid rgba(120,170,230,.22) !important; }
+
+/* MOVE ENTIRE APP GRID DOWN 2MM */
+body.home_menu_page .o_apps_container { position: relative !important; top: 8px !important; }
+
+/* COMPLETE APP CARD BORDERS */
+body.home_menu_page .o_apps_container .o_app.o_app--reorderable { border: 1px solid rgba(91,169,255,.55) !important; outline: none !important; box-shadow: 0 0 0 1px rgba(91,169,255,.08), 0 8px 24px rgba(4,16,38,.25) !important; border-radius: 18px !important; box-sizing: border-box !important; }
+body.home_menu_page .o_apps_container .o_app.o_app--reorderable:hover { border-color: rgba(91,169,255,.9) !important; box-shadow: 0 0 0 1px rgba(91,169,255,.18), 0 0 16px rgba(47,128,237,.2) !important; }

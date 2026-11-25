@@ -76,7 +76,40 @@ patch(HomeMenu.prototype, {
             }
         });
     },
+    _applyAppIcons(container) {
+        const iconMap = {
+            crm: "crm.png",
+            project: "project.png",
+            contacts: "contacts.png",
+            calendar: "calendar.png",
+            hr: "employees.png",
+            hr_recruitment: "recruitment.png",
+            mail: "discuss.png",
+            website: "website.png",
+            sale: "sales.png",
+            account: "accounting.png",
+            survey: "surveys.png",
+            hr_timesheet: "timesheets.png",
+            spreadsheet_dashboard: "dashboards.png",
+            project_todo: "todo.png",
+            hr_attendance: "attendances.png",
+            hr_expense: "expenses.png",
+            event: "events.png",
+            mass_mailing: "email_marketing.png",
+            website_slides: "elearning.png",
+            utm: "link_tracker.png"
+        };
 
+        container.querySelectorAll(".o_app").forEach((el) => {
+            const module = (el.dataset.menuXmlid || "").split(".")[0];
+            const file = iconMap[module];
+            const img = el.querySelector(".o_app_icon");
+
+            if (file && img) {
+                img.src = `/theme_blueyellow/static/src/img/app_icons_transparent/${file}`;
+            }
+        });
+    },
     _applySavedOrder(container) {
         const saved = this._readSavedOrder();
         if (!saved.length) {
@@ -126,6 +159,7 @@ patch(HomeMenu.prototype, {
         container.dataset.byReorderReady = "1";
         this._applySavedOrder(container);
         this._applyAppLinks(container);
+        this._applyAppIcons(container);
 
         let draggingEl = null;
 
@@ -194,3 +228,5 @@ patch(HomeMenu.prototype, {
         return super.onMenuClick(...arguments);
     },
 });
+
+
