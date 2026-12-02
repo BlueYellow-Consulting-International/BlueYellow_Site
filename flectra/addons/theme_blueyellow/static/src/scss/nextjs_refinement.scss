@@ -1414,56 +1414,231 @@ body:has(form.oe_login_form) .oe_login_form .form-control{width:100%!important}
 @media (max-width: 991px) { #wrap:has(#contactus_form) .s_text_block .row { row-gap: 20px !important; } #wrap:has(#contactus_form) .s_text_block .row > .col-lg-8, #wrap:has(#contactus_form) .s_text_block .row > .col-lg-4 { flex: 0 0 100% !important; max-width: 100% !important; } }
 /* PROFESSIONAL THANK YOU PAGE */ #wrap:has(.fa-thumbs-up) .s_text_block { min-height: 520px !important; padding: 90px 24px !important; background: radial-gradient(ellipse at 50% 20%, rgba(124,58,237,.16), transparent 55%), radial-gradient(ellipse at 15% 60%, rgba(0,145,255,.09), transparent 45%), #07070b !important; } #wrap:has(.fa-thumbs-up) .s_text_block > .container { max-width: 1050px !important; } #wrap:has(.fa-thumbs-up) .s_text_block .row { align-items: center !important; justify-content: center !important; gap: 28px !important; } #wrap:has(.fa-thumbs-up) .s_text_block .col-lg-7 { padding: 52px 42px !important; background: linear-gradient(145deg,#11111f,#0b0b13) !important; border: 1px solid rgba(139,92,246,.35) !important; border-radius: 24px !important; box-shadow: 0 24px 70px rgba(0,0,0,.35) !important; } #wrap:has(.fa-thumbs-up) .fa-thumbs-up { display: flex !important; align-items: center !important; justify-content: center !important; width: 76px !important; height: 76px !important; margin: 0 auto 24px !important; border-radius: 24px !important; background: linear-gradient(135deg,#7c3aed,#4f6cf6) !important; color: white !important; font-size: 32px !important; box-shadow: 0 10px 35px rgba(124,58,237,.3) !important; } #wrap:has(.fa-thumbs-up) h1 { margin: 0 0 18px !important; font-size: clamp(42px,5vw,64px) !important; font-weight: 850 !important; letter-spacing: -2px !important; background: linear-gradient(90deg,#d8b4fe,#818cf8) !important; -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important; } #wrap:has(.fa-thumbs-up) .s_hr { padding: 8px 0 18px !important; } #wrap:has(.fa-thumbs-up) .s_hr hr { border-color: rgba(139,92,246,.35) !important; opacity: 1 !important; } #wrap:has(.fa-thumbs-up) h5 { color: #e4e4e7 !important; font-size: 19px !important; font-weight: 600 !important; } #wrap:has(.fa-thumbs-up) h5 .fa-check-circle { color: #34d399 !important; margin-right: 7px !important; } #wrap:has(.fa-thumbs-up) p { color: #a1a1aa !important; font-size: 16px !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 { padding: 28px !important; background: #10101a !important; border: 1px solid #29243e !important; border-radius: 20px !important; color: #d4d4d8 !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 li:first-child { margin-bottom: 16px !important; color: white !important; font-size: 19px !important; font-weight: 700 !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 li { margin-bottom: 12px !important; color: #c4c4ce !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 i { color: #a78bfa !important; } @media(max-width:767px) { #wrap:has(.fa-thumbs-up) .s_text_block { padding: 48px 16px !important; } #wrap:has(.fa-thumbs-up) .s_text_block .col-lg-7 { padding: 34px 22px !important; } }
 /* PROFESSIONAL THANK YOU PAGE */ #wrap:has(.fa-thumbs-up) .s_text_block { min-height: 520px !important; padding: 90px 24px !important; background: radial-gradient(ellipse at 50% 20%, rgba(124,58,237,.16), transparent 55%), radial-gradient(ellipse at 15% 60%, rgba(0,145,255,.09), transparent 45%), #07070b !important; } #wrap:has(.fa-thumbs-up) .s_text_block > .container { max-width: 1050px !important; } #wrap:has(.fa-thumbs-up) .s_text_block .row { align-items: center !important; justify-content: center !important; gap: 28px !important; } #wrap:has(.fa-thumbs-up) .s_text_block .col-lg-7 { padding: 52px 42px !important; background: linear-gradient(145deg,#11111f,#0b0b13) !important; border: 1px solid rgba(139,92,246,.35) !important; border-radius: 24px !important; box-shadow: 0 24px 70px rgba(0,0,0,.35) !important; } #wrap:has(.fa-thumbs-up) .fa-thumbs-up { display: flex !important; align-items: center !important; justify-content: center !important; width: 76px !important; height: 76px !important; margin: 0 auto 24px !important; border-radius: 24px !important; background: linear-gradient(135deg,#7c3aed,#4f6cf6) !important; color: white !important; font-size: 32px !important; box-shadow: 0 10px 35px rgba(124,58,237,.3) !important; } #wrap:has(.fa-thumbs-up) h1 { margin: 0 0 18px !important; font-size: clamp(42px,5vw,64px) !important; font-weight: 850 !important; letter-spacing: -2px !important; background: linear-gradient(90deg,#d8b4fe,#818cf8) !important; -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important; } #wrap:has(.fa-thumbs-up) .s_hr { padding: 8px 0 18px !important; } #wrap:has(.fa-thumbs-up) .s_hr hr { border-color: rgba(139,92,246,.35) !important; opacity: 1 !important; } #wrap:has(.fa-thumbs-up) h5 { color: #e4e4e7 !important; font-size: 19px !important; font-weight: 600 !important; } #wrap:has(.fa-thumbs-up) h5 .fa-check-circle { color: #34d399 !important; margin-right: 7px !important; } #wrap:has(.fa-thumbs-up) p { color: #a1a1aa !important; font-size: 16px !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 { padding: 28px !important; background: #10101a !important; border: 1px solid #29243e !important; border-radius: 20px !important; color: #d4d4d8 !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 li:first-child { margin-bottom: 16px !important; color: white !important; font-size: 19px !important; font-weight: 700 !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 li { margin-bottom: 12px !important; color: #c4c4ce !important; } #wrap:has(.fa-thumbs-up) .col-lg-4 i { color: #a78bfa !important; } @media(max-width:767px) { #wrap:has(.fa-thumbs-up) .s_text_block { padding: 48px 16px !important; } #wrap:has(.fa-thumbs-up) .s_text_block .col-lg-7 { padding: 34px 22px !important; } }
-/* PROFESSIONAL SIGNUP PAGE */ body:has(.oe_signup_form) #wrap { background: radial-gradient(ellipse at 50% 25%,rgba(124,58,237,.16),transparent 55%),radial-gradient(ellipse at 15% 60%,rgba(0,145,255,.08),transparent 45%),#07070b !important; } body:has(.oe_signup_form) .oe_signup_form { box-sizing:border-box !important; width:100% !important; max-width:440px !important; margin:55px auto !important; padding:38px 32px !important; background:linear-gradient(145deg,#11111f,#0b0b13) !important; border:1px solid rgba(139,92,246,.38) !important; border-radius:22px !important; box-shadow:0 20px 65px rgba(0,0,0,.35) !important; } body:has(.oe_signup_form) .oe_signup_form label { display:block !important; margin-bottom:9px !important; color:#e4e4e7 !important; font-size:14px !important; font-weight:500 !important; } body:has(.oe_signup_form) .oe_signup_form .form-control { width:100% !important; min-height:46px !important; padding:11px 14px !important; color:#f4f4f5 !important; background:#0b0b14 !important; border:1px solid #343447 !important; border-radius:11px !important; box-shadow:none !important; } body:has(.oe_signup_form) .oe_signup_form .form-control:focus { border-color:#8b5cf6 !important; box-shadow:0 0 0 3px rgba(139,92,246,.18) !important; } body:has(.oe_signup_form) .oe_signup_form .mb-3 { margin-bottom:19px !important; } body:has(.oe_signup_form) .oe_signup_form .oe_login_buttons { padding-top:12px !important; } body:has(.oe_signup_form) .oe_signup_form button[type=submit] { min-height:46px !important; color:white !important; font-weight:700 !important; background:linear-gradient(100deg,#7c3aed,#5965f2) !important; border:0 !important; border-radius:11px !important; box-shadow:0 8px 24px rgba(124,58,237,.22) !important; transition:transform .2s,filter .2s !important; } body:has(.oe_signup_form) .oe_signup_form button[type=submit]:hover { filter:brightness(1.12) !important; transform:translateY(-1px) !important; } body:has(.oe_signup_form) .oe_signup_form a.btn-link { margin-top:12px !important; color:#a78bfa !important; text-decoration:none !important; } body:has(.oe_signup_form) .oe_signup_form a.btn-link:hover { color:#c4b5fd !important; } @media(max-width:575px) { body:has(.oe_signup_form) .oe_signup_form { max-width:calc(100% - 32px) !important; margin:35px auto !important; padding:28px 22px !important; } }
-/* PREMIUM SIGNUP */ body:has(form.oe_signup_form) .oe_signup_form { max-width: 460px !important; margin: 0 auto !important; padding: 42px 38px !important; border: 1px solid rgba(139,92,246,.35) !important; border-radius: 24px !important; background: linear-gradient(145deg,#141421 0%,#090910 100%) !important; box-shadow: 0 25px 80px rgba(0,0,0,.55),0 0 45px rgba(124,58,237,.10) !important; } body:has(form.oe_signup_form) .oe_signup_form:before { content: "Create your account"; display: block; margin-bottom: 10px; color: #fff; font-size: 30px; font-weight: 800; letter-spacing: -1px; text-align: center; } body:has(form.oe_signup_form) .oe_signup_form:after { content: "Start your journey with Smart Consulting"; display: block; margin-top: -365px; margin-bottom: 34px; color: #a1a1aa; font-size: 13px; text-align: center; pointer-events: none; } body:has(form.oe_signup_form) .oe_signup_form label { color: #e4e4e7 !important; font-weight: 600 !important; font-size: 13px !important; } body:has(form.oe_signup_form) .oe_signup_form .form-control { min-height: 48px !important; padding: 12px 15px !important; border: 1px solid #303044 !important; border-radius: 12px !important; background: #090912 !important; color: #fff !important; transition: border-color .2s,box-shadow .2s !important; } body:has(form.oe_signup_form) .oe_signup_form .form-control:focus { border-color: #8b5cf6 !important; box-shadow: 0 0 0 3px rgba(139,92,246,.16) !important; } body:has(form.oe_signup_form) .oe_signup_form .oe_login_buttons .btn-primary { min-height: 50px !important; border: 0 !important; border-radius: 12px !important; background: linear-gradient(100deg,#7c3aed,#5558f2) !important; color: white !important; font-weight: 700 !important; box-shadow: 0 8px 25px rgba(124,58,237,.25) !important; transition: transform .2s,box-shadow .2s !important; } body:has(form.oe_signup_form) .oe_signup_form .oe_login_buttons .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(124,58,237,.4) !important; } body:has(form.oe_signup_form) .oe_signup_form .oe_login_buttons a { color: #b9a1ff !important; text-decoration: none !important; } @media(max-width:576px) { body:has(form.oe_signup_form) .oe_signup_form { padding: 30px 22px !important; margin: 20px 16px !important; } }
-/* PREMIUM SIGNUP FIX */ body:has(form.oe_signup_form) .oe_signup_form:after { display: none !important; } body:has(form.oe_signup_form) .oe_signup_form:before { content: "Create your account\A Start your journey with Smart Consulting" !important; white-space: pre-line !important; margin: 0 0 30px !important; line-height: 1.5 !important; text-align: center !important; } body:has(form.oe_signup_form) .oe_signup_form { padding: 38px !important; height: auto !important; min-height: 0 !important; overflow: visible !important; } body:has(form.oe_signup_form) .oe_signup_form .mb-3 { margin-bottom: 20px !important; } body:has(form.oe_signup_form) .oe_signup_form .oe_login_buttons { padding-top: 12px !important; } body:has(form.oe_signup_form) #wrap { padding-top: 45px !important; padding-bottom: 55px !important; }
+/* SIGNUP PREMIUM CLEAN вЂ” signup only */
+body:has(form.oe_signup_form) #wrapwrap {
+    min-height: 100vh !important;
+    background:
+        radial-gradient(ellipse at 18% 18%, rgba(124, 58, 237, .20), transparent 42%),
+        radial-gradient(ellipse at 82% 78%, rgba(59, 130, 246, .14), transparent 44%),
+        #07070b !important;
+}
 
-/* SIGNUP PAGE LAYOUT FIX */
-body:has(.oe_signup_form) { height: auto !important; min-height: 100vh !important; }
-#wrapwrap:has(.oe_signup_form) { height: auto !important; min-height: 100vh !important; overflow: visible !important; flex: 1 0 auto !important; }
-
-/* PREMIUM SIGNUP TYPOGRAPHY */
-body:has(.oe_signup_form) .oe_signup_form::before { content: 'Create your account' !important; display: block !important; font-size: 30px !important; line-height: 1.2 !important; font-weight: 800 !important; text-align: center !important; margin: 0 0 10px !important; background: linear-gradient(90deg,#e9d5ff,#818cf8) !important; -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important; }
-body:has(.oe_signup_form) .oe_signup_form::after { content: 'Start your journey with Smart Consulting' !important; display: block !important; font-size: 13px !important; line-height: 1.5 !important; font-weight: 400 !important; text-align: center !important; color: #a1a1aa !important; margin: 0 0 30px !important; }
-/* PREMIUM SIGNUP REFINEMENT */ body:has(.oe_signup_form) #wrap { background: radial-gradient(ellipse at 50% 35%,rgba(124,58,237,.13),transparent 48%),radial-gradient(ellipse at 15% 75%,rgba(0,145,255,.07),transparent 40%),#07070b !important; } body:has(.oe_signup_form) main { min-height: 680px !important; display:flex !important; align-items:center !important; justify-content:center !important; padding:55px 20px !important; } body:has(.oe_signup_form) .oe_website_login_container { width:100% !important; max-width:1100px !important; margin:auto !important; } body:has(.oe_signup_form) .oe_signup_form { width:100% !important; max-width:500px !important; margin:0 auto !important; padding:42px 40px !important; border-radius:26px !important; } body:has(.oe_signup_form) .oe_signup_form::before { content:"Create your account" !important; display:block !important; margin:0 0 10px !important; font-size:30px !important; line-height:1.2 !important; font-weight:800 !important; text-align:center !important; background:linear-gradient(90deg,#e9d5ff,#818cf8) !important; -webkit-background-clip:text !important; background-clip:text !important; color:transparent !important; } body:has(.oe_signup_form) .oe_signup_form::after { content:"Start your journey with Smart Consulting" !important; display:block !important; position:static !important; margin:0 0 32px !important; color:#a1a1aa !important; font-size:14px !important; line-height:1.5 !important; text-align:center !important; } body:has(.oe_signup_form) .oe_signup_form .mb-3 { margin-bottom:22px !important; } body:has(.oe_signup_form) .oe_signup_form .form-control { min-height:50px !important; } body:has(.oe_signup_form) #wrapwrap { min-height:100vh !important; height:auto !important; overflow:visible !important; } @media(max-width:575px) { body:has(.oe_signup_form) main { min-height:600px !important; padding:35px 14px !important; } body:has(.oe_signup_form) .oe_signup_form { padding:30px 22px !important; } }
-/* PREMIUM COMPACT SIGNUP */ body:has(.oe_signup_form) main { min-height:600px !important; padding:42px 24px !important; } body:has(.oe_signup_form) .oe_website_login_container { display:grid !important; grid-template-columns:minmax(0,1fr) 440px !important; align-items:center !important; gap:75px !important; max-width:1000px !important; width:100% !important; } body:has(.oe_signup_form) .oe_website_login_container::before { content:"SMART CONSULTING\A\A Build your next chapter.\A With clarity. With confidence.\A\A We help businesses turn complex challenges into meaningful progress." !important; display:block !important; white-space:pre-line !important; color:#a1a1aa !important; font-size:17px !important; line-height:1.8 !important; max-width:440px !important; padding:30px 0 30px 24px !important; border-left:2px solid #7c3aed !important; } body:has(.oe_signup_form) .oe_signup_form { max-width:440px !important; padding:28px 30px !important; margin:0 !important; border-radius:22px !important; } body:has(.oe_signup_form) .oe_signup_form::before { content:"Create your account" !important; font-size:27px !important; line-height:1.2 !important; margin-bottom:8px !important; } body:has(.oe_signup_form) .oe_signup_form::after { display:none !important; } body:has(.oe_signup_form) .oe_signup_form .mb-3 { margin-bottom:14px !important; } body:has(.oe_signup_form) .oe_signup_form .form-control { min-height:44px !important; padding:9px 13px !important; } body:has(.oe_signup_form) .oe_signup_form .oe_login_buttons { padding-top:6px !important; } body:has(.oe_signup_form) .oe_signup_form .oe_login_buttons .btn-primary { min-height:46px !important; } @media(max-width:767px) { body:has(.oe_signup_form) .oe_website_login_container { display:block !important; max-width:440px !important; } body:has(.oe_signup_form) .oe_website_login_container::before { display:none !important; } body:has(.oe_signup_form) .oe_signup_form { margin:0 auto !important; padding:28px 22px !important; } body:has(.oe_signup_form) main { min-height:0 !important; padding:35px 14px !important; } }
-/* PREMIUM COMPACT SIGNUP */ body:has(.oe_signup_form) main { min-height:600px !important; padding:42px 24px !important; } body:has(.oe_signup_form) .oe_website_login_container { display:grid !important; grid-template-columns:minmax(0,1fr) 440px !important; align-items:center !important; gap:75px !important; max-width:1000px !important; width:100% !important; } body:has(.oe_signup_form) .oe_website_login_container::before { content:"SMART CONSULTING\A\A Build your next chapter.\A With clarity. With confidence.\A\A We help businesses turn complex challenges into meaningful progress." !important; display:block !important; white-space:pre-line !important; color:#a1a1aa !important; font-size:17px !important; line-height:1.8 !important; max-width:440px !important; padding:30px 0 30px 24px !important; border-left:2px solid #7c3aed !important; } body:has(.oe_signup_form) .oe_signup_form { max-width:440px !important; padding:28px 30px !important; margin:0 !important; border-radius:22px !important; } body:has(.oe_signup_form) .oe_signup_form::before { content:"Create your account" !important; font-size:27px !important; line-height:1.2 !important; margin-bottom:8px !important; } body:has(.oe_signup_form) .oe_signup_form::after { display:none !important; } body:has(.oe_signup_form) .oe_signup_form .mb-3 { margin-bottom:14px !important; } body:has(.oe_signup_form) .oe_signup_form .form-control { min-height:44px !important; padding:9px 13px !important; } body:has(.oe_signup_form) .oe_signup_form .oe_login_buttons { padding-top:6px !important; } body:has(.oe_signup_form) .oe_signup_form .oe_login_buttons .btn-primary { min-height:46px !important; } @media(max-width:767px) { body:has(.oe_signup_form) .oe_website_login_container { display:block !important; max-width:440px !important; } body:has(.oe_signup_form) .oe_website_login_container::before { display:none !important; } body:has(.oe_signup_form) .oe_signup_form { margin:0 auto !important; padding:28px 22px !important; } body:has(.oe_signup_form) main { min-height:0 !important; padding:35px 14px !important; } }
-/* SIGNUP PREMIUM LAYOUT */ .oe_website_login_container { width: calc(100% - 48px) !important; max-width: 1120px !important; grid-template-columns: minmax(0, 1fr) 420px !important; gap: clamp(48px, 7vw, 110px) !important; align-items: center !important; margin: 0 auto !important; } .oe_website_login_container::before { content: "SMART CONSULTING\a\aBuild your next chapter.\aWith clarity. With confidence.\a\aWe help businesses turn complex challenges into meaningful progress." !important; display: flex !important; flex-direction: column !important; justify-content: center !important; min-height: 330px !important; padding: 48px !important; box-sizing: border-box !important; border: 1px solid rgba(139,92,246,.25) !important; border-left: 2px solid #8b5cf6 !important; border-radius: 22px !important; background: radial-gradient(ellipse at 15% 10%,rgba(99,102,241,.16),transparent 65%),linear-gradient(145deg,#11111c,#09090d) !important; box-shadow: 0 24px 70px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.04) !important; color: #c4c4d4 !important; font-size: 17px !important; line-height: 1.9 !important; white-space: pre-line !important; } .oe_signup_form { width: 100% !important; max-width: 420px !important; padding: 30px 32px !important; border-radius: 22px !important; } .oe_signup_form::before { font-size: 25px !important; line-height: 1.3 !important; margin-bottom: 22px !important; } .oe_signup_form .mb-3 { margin-bottom: 14px !important; } .oe_signup_form .form-control { min-height: 42px !important; } @media(max-width:900px) { .oe_website_login_container { width: calc(100% - 32px) !important; grid-template-columns: 1fr !important; gap: 24px !important; } .oe_website_login_container::before { min-height: 180px !important; padding: 28px !important; } .oe_signup_form { max-width: 100% !important; } }
-/* PREMIUM SIGNUP BRAND PANEL */
-body:has(.oe_signup_form) .oe_website_login_container::before {
-    min-height: 300px !important;
-    padding: 52px 42px !important;
+body:has(form.oe_signup_form) main {
+    min-height: 100vh !important;
     display: flex !important;
     align-items: center !important;
-    align-self: center !important;
+    justify-content: center !important;
+    padding: 56px 24px !important;
     box-sizing: border-box !important;
-
-    border: 1px solid rgba(139, 92, 246, 0.32) !important;
-    border-left: 3px solid #8b5cf6 !important;
-    border-radius: 26px !important;
-
-    background:
-        radial-gradient(
-            ellipse at 5% 5%,
-            rgba(124, 58, 237, 0.20),
-            transparent 55%
-        ),
-        linear-gradient(
-            145deg,
-            #171526 0%,
-            #10101a 55%,
-            #090910 100%
-        ) !important;
-
-    box-shadow:
-        0 24px 70px rgba(0, 0, 0, 0.35),
-        0 0 35px rgba(124, 58, 237, 0.09),
-        inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
-
-    color: #cbd5e1 !important;
-    font-size: 16px !important;
-    line-height: 2 !important;
-    letter-spacing: 0.15px !important;
-    white-space: pre-line !important;
-    position: relative !important;
 }
+
+body:has(form.oe_signup_form) .oe_website_login_container {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 440px) !important;
+    align-items: center !important;
+    gap: clamp(36px, 6vw, 88px) !important;
+    width: 100% !important;
+    max-width: 1120px !important;
+    margin: 0 auto !important;
+}
+
+body:has(form.oe_signup_form) .oe_website_login_container::before {
+    content: "SMART CONSULTING\a\aBuild your next chapter.\aWith clarity. With confidence.\a\aWe help businesses turn complex challenges into meaningful progress." !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    min-height: 360px !important;
+    padding: clamp(32px, 4vw, 56px) !important;
+    box-sizing: border-box !important;
+    border: 1px solid rgba(139, 92, 246, .28) !important;
+    border-left: 2px solid #8b5cf6 !important;
+    border-radius: 24px !important;
+    background:
+        radial-gradient(ellipse at 15% 10%, rgba(99, 102, 241, .20), transparent 65%),
+        linear-gradient(145deg, #12121e, #09090e) !important;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, .36), inset 0 1px rgba(255, 255, 255, .04) !important;
+    color: #c9c9d8 !important;
+    font-size: 17px !important;
+    line-height: 1.9 !important;
+    white-space: pre-line !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+    padding: 38px 34px !important;
+    border: 1px solid rgba(139, 92, 246, .32) !important;
+    border-radius: 24px !important;
+    background: linear-gradient(145deg, #141421, #090910) !important;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, .52), 0 0 42px rgba(124, 58, 237, .09) !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form::before {
+    content: "Create your account" !important;
+    display: block !important;
+    margin: 0 0 10px !important;
+    color: #f5f3ff !important;
+    font-size: 29px !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    letter-spacing: -1px !important;
+    text-align: center !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form::after {
+    content: "Start your journey with Smart Consulting" !important;
+    display: block !important;
+    margin: 0 0 28px !important;
+    color: #a1a1aa !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form label {
+    display: block !important;
+    margin-bottom: 8px !important;
+    color: #e4e4e7 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form .form-control {
+    width: 100% !important;
+    min-height: 47px !important;
+    padding: 11px 14px !important;
+    color: #f4f4f5 !important;
+    background: #090912 !important;
+    border: 1px solid #303044 !important;
+    border-radius: 11px !important;
+    box-shadow: none !important;
+    transition: border-color .2s, box-shadow .2s !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form .form-control:focus {
+    border-color: #8b5cf6 !important;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, .16) !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form .mb-3 {
+    margin-bottom: 17px !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form .oe_login_buttons {
+    padding-top: 8px !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form button[type="submit"],
+body:has(form.oe_signup_form) .oe_signup_form .oe_login_buttons .btn-primary {
+    min-height: 49px !important;
+    color: #fff !important;
+    font-weight: 700 !important;
+    background: linear-gradient(100deg, #7c3aed, #5965f2) !important;
+    border: 0 !important;
+    border-radius: 11px !important;
+    box-shadow: 0 8px 25px rgba(124, 58, 237, .24) !important;
+    transition: transform .2s, filter .2s !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form button[type="submit"]:hover,
+body:has(form.oe_signup_form) .oe_signup_form .oe_login_buttons .btn-primary:hover {
+    filter: brightness(1.1) !important;
+    transform: translateY(-1px) !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form a.btn-link {
+    color: #b9a1ff !important;
+    text-decoration: none !important;
+}
+
+body:has(form.oe_signup_form) .oe_signup_form a.btn-link:hover {
+    color: #d4c4ff !important;
+}
+
+@media (max-width: 900px) {
+    body:has(form.oe_signup_form) .oe_website_login_container {
+        grid-template-columns: minmax(0, 1fr) !important;
+        max-width: 560px !important;
+        gap: 24px !important;
+    }
+
+    body:has(form.oe_signup_form) .oe_website_login_container::before {
+        min-height: 190px !important;
+        padding: 28px !important;
+    }
+
+    body:has(form.oe_signup_form) .oe_signup_form {
+        max-width: 100% !important;
+    }
+}
+
+@media (max-width: 575px) {
+    body:has(form.oe_signup_form) main {
+        padding: 28px 14px !important;
+    }
+
+    body:has(form.oe_signup_form) .oe_signup_form {
+        padding: 28px 22px !important;
+        border-radius: 20px !important;
+    }
+
+    body:has(form.oe_signup_form) .oe_signup_form::before {
+        font-size: 25px !important;
+    }
+}
+/* LOGIN PAGE: hide global header/footer */ body:has(form.oe_login_form) #wrapwrap > header#top, body:has(form.oe_login_form) #wrapwrap > footer#bottom { display: none !important; }
+/* LOGIN: hide hero */ body:has(form.oe_login_form) .oe_website_login_container::before { content: none !important; display: none !important; } body:has(form.oe_login_form) .oe_website_login_container { display: block !important; width: 100% !important; max-width: 520px !important; height: auto !important; min-height: 0 !important; margin: 0 auto !important; padding: 0 !important; background: transparent !important; border: 0 !important; box-shadow: none !important; }
+/* LOGIN PREMIUM */ body:has(form.oe_login_form) #wrapwrap { min-height: 100vh !important; background: radial-gradient(ellipse at 50% 15%, rgba(29,111,232,.13) 0%, transparent 42%), linear-gradient(180deg, #050506 0%, #080a10 55%, #030405 100%) !important; } body:has(form.oe_login_form) .oe_website_login_container { position: relative !important; box-sizing: border-box !important; max-width: 480px !important; margin: 72px auto 40px !important; padding: 38px 36px 34px !important; border: 1px solid rgba(130,145,180,.22) !important; border-radius: 22px !important; background: linear-gradient(145deg, rgba(17,19,29,.98), rgba(8,9,14,.98)) !important; box-shadow: 0 28px 80px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.035) !important; } body:has(form.oe_login_form) .oe_login_form .form-control { min-height: 48px !important; padding: 12px 15px !important; color: #f4f4f5 !important; background: #0b0d13 !important; border: 1px solid #292d38 !important; border-radius: 11px !important; box-shadow: none !important; transition: border-color .2s ease, box-shadow .2s ease !important; } body:has(form.oe_login_form) .oe_login_form .form-control:focus { border-color: #286bd6 !important; box-shadow: 0 0 0 3px rgba(40,107,214,.16) !important; outline: none !important; } body:has(form.oe_login_form) .oe_login_form label { color: #d5d8e1 !important; font-weight: 500 !important; } body:has(form.oe_login_form) .oe_login_form .btn-primary { min-height: 49px !important; margin-top: 8px !important; color: #fff !important; background: linear-gradient(100deg, #0758b8, #246fe0) !important; border: 1px solid rgba(95,155,255,.35) !important; border-radius: 11px !important; box-shadow: 0 8px 24px rgba(0,79,180,.22) !important; font-weight: 600 !important; letter-spacing: .15px !important; transition: transform .2s ease, box-shadow .2s ease, filter .2s ease !important; } body:has(form.oe_login_form) .oe_login_form .btn-primary:hover { transform: translateY(-1px) !important; filter: brightness(1.08) !important; box-shadow: 0 12px 30px rgba(0,79,180,.3) !important; } body:has(form.oe_login_form) .oe_login_form a { color: #8ebaff !important; text-decoration: none !important; } body:has(form.oe_login_form) .oe_login_form a:hover { color: #ffd700 !important; } body:has(form.oe_login_form) .oe_login_form { color: #e5e7eb !important; }
+/* LOGIN PREMIUM: single card */ body:has(form.oe_login_form) .oe_website_login_container { width: 100% !important; max-width: 520px !important; margin: 72px auto 40px !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; } body:has(form.oe_login_form) form.oe_login_form { box-sizing: border-box !important; width: 100% !important; padding: 42px 40px 38px !important; border: 1px solid rgba(130,145,180,.22) !important; border-radius: 22px !important; background: linear-gradient(145deg, #11131d 0%, #090a10 100%) !important; box-shadow: 0 28px 80px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.04) !important; } body:has(form.oe_login_form) form.oe_login_form input, body:has(form.oe_login_form) form.oe_login_form .form-control { color: #f4f4f5 !important; background-color: #0b0d13 !important; border: 1px solid #292d38 !important; border-radius: 11px !important; box-shadow: none !important; } body:has(form.oe_login_form) form.oe_login_form input:-webkit-autofill, body:has(form.oe_login_form) form.oe_login_form input:-webkit-autofill:hover, body:has(form.oe_login_form) form.oe_login_form input:-webkit-autofill:focus { -webkit-text-fill-color: #f4f4f5 !important; -webkit-box-shadow: 0 0 0 1000px #0b0d13 inset !important; border: 1px solid #292d38 !important; transition: background-color 99999s ease-out !important; } body:has(form.oe_login_form) form.oe_login_form input:focus { border-color: #286bd6 !important; box-shadow: 0 0 0 3px rgba(40,107,214,.16) !important; outline: none !important; }
+/* LOGIN PREMIUM: heading */ body:has(form.oe_login_form) form.oe_login_form { position: relative !important; padding: 38px 40px 38px !important; } body:has(form.oe_login_form) form.oe_login_form::before { content: "Welcome back"; display: block !important; padding-top: 18px !important; margin-bottom: 52px !important; border-top: 2px solid #0758b8 !important; color: #f4f4f5 !important; font-size: 28px !important; line-height: 1.25 !important; font-weight: 650 !important; letter-spacing: -.6px !important; } body:has(form.oe_login_form) form.oe_login_form::after { content: "Sign in to continue to your workspace"; position: absolute !important; top: 96px !important; left: 40px !important; color: #9299aa !important; font-size: 13px !important; line-height: 1.4 !important; font-weight: 400 !important; }
+/* LOGIN FINAL ALIGN */ body:has(form.oe_login_form) main .container:has(.oe_website_login_container){display:flex!important;justify-content:center!important;} body:has(form.oe_login_form) .oe_website_login_container{margin-left:auto!important;margin-right:auto!important;}
+
+/* SIGNUP PURPLE SPLIT LAYOUT */
+.by-auth-shell:has(.by-signup-hero) .o_database_list{max-width:1080px!important;width:100%!important;margin:0 auto!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:24px!important;border-radius:24px!important;background:#09090b!important;border:1px solid #27272a!important;box-shadow:0 24px 80px rgba(0,0,0,.45)!important;}
+.by-auth-shell:has(.by-signup-hero) .by-signup-hero{min-width:0;padding:36px 32px;border-radius:18px;background:radial-gradient(ellipse at 15% 10%,rgba(168,85,247,.25),transparent 55%),linear-gradient(145deg,#181322,#09090b 75%);display:flex;align-items:center;color:#fff;}
+.by-auth-shell:has(.by-signup-hero) .by-signup-hero h1{font-size:clamp(30px,3vw,46px);line-height:1.12;font-weight:750;letter-spacing:-.04em;color:#fff;margin:18px 0;}
+.by-auth-shell:has(.by-signup-hero) .by-signup-hero p{color:#c4b5d8;font-size:16px;line-height:1.7;}
+.by-auth-shell:has(.by-signup-hero) .by-signup-hero .by-signup-eyebrow{font-size:11px;letter-spacing:.18em;font-weight:700;color:#c084fc;}
+.by-auth-shell:has(.by-signup-hero) .by-signup-hero ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px;color:#e9ddf7;}
+.by-auth-shell:has(.by-signup-hero) .by-signup-hero li:before{content:'✓';display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-right:12px;border-radius:50%;background:rgba(168,85,247,.18);color:#c084fc;font-weight:700;}
+.by-auth-shell:has(.by-signup-hero) .o_database_list>.card-body{min-width:0;padding:32px!important;background:transparent!important;}
+.by-auth-shell:has(.by-signup-hero) .o_database_list .text-center.pb-3.border-bottom{display:none!important;}
+.by-auth-shell:has(.by-signup-hero) form.oe_signup_form{color:#f4f4f5;}
+.by-auth-shell:has(.by-signup-hero) form.oe_signup_form .form-control{min-height:48px;border-radius:12px!important;background:#111113!important;border:1px solid #303036!important;color:#fff!important;box-shadow:none!important;}
+.by-auth-shell:has(.by-signup-hero) form.oe_signup_form .form-control:focus{border-color:#a855f7!important;box-shadow:0 0 0 3px rgba(168,85,247,.16)!important;}
+.by-auth-shell:has(.by-signup-hero) form.oe_signup_form .btn-primary{min-height:50px;border:0!important;border-radius:12px!important;background:linear-gradient(100deg,#9333ea,#c084fc)!important;color:#fff!important;font-weight:700;box-shadow:0 10px 30px rgba(147,51,234,.22)!important;}
+@media(max-width:767px){.by-auth-shell:has(.by-signup-hero) .o_database_list{grid-template-columns:minmax(0,1fr);padding:12px!important;gap:12px;}.by-auth-shell:has(.by-signup-hero) .by-signup-hero{padding:28px 24px;}.by-auth-shell:has(.by-signup-hero) .o_database_list>.card-body{padding:24px!important;}}
+/* PORTAL ACCOUNT CARDS */ .o_portal_wrap #portal_client_category .o_portal_index_card > a.text-bg-light { background: #111113 !important; color: #f4f4f5 !important; border: 1px solid #27272a !important; border-radius: 14px !important; box-shadow: none !important; } .o_portal_wrap #portal_client_category .o_portal_index_card > a.text-bg-light span:not(.d-none) { color: #ffffff !important; } .o_portal_wrap #portal_client_category .o_portal_index_card > a.text-bg-light p { color: #b9bbc3 !important; } .o_portal_wrap #portal_client_category .o_portal_index_card > a.text-bg-light:hover { background: #18181b !important; border-color: #3f3f46 !important; }
+/* PORTAL COMMON CARD */ .o_portal_wrap #portal_common_category .o_portal_index_card > a.text-bg-light { background: #111113 !important; color: #f4f4f5 !important; border: 1px solid #27272a !important; border-radius: 14px !important; box-shadow: none !important; } .o_portal_wrap #portal_common_category .o_portal_index_card > a.text-bg-light h5, .o_portal_wrap #portal_common_category .o_portal_index_card > a.text-bg-light span { color: #ffffff !important; } .o_portal_wrap #portal_common_category .o_portal_index_card > a.text-bg-light p { color: #b9bbc3 !important; } .o_portal_wrap #portal_common_category .o_portal_index_card > a.text-bg-light:hover { background: #18181b !important; border-color: #3f3f46 !important; }
+/* BLUEYELLOW: compact header */
+#wrapwrap > header#top {
+    min-height: 0 !important;
+}
+
+#wrapwrap > header#top .navbar {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+/* BLUEYELLOW: compact feature cards */
+.s_features .o_grid_item.g-height-7 {
+    height: 270px !important;
+    min-height: 270px !important;
+}
+/* BLUEYELLOW: footer dots and readable text */
+.sc-footer .sc-container { font-size: 14px !important; }
+.sc-footer .sc-container i, .sc-footer .sc-container b { display: inline-block !important; width: 7px !important; height: 7px !important; min-width: 7px !important; border-radius: 50% !important; background: #35d98a !important; font-size: 0 !important; line-height: 0 !important; vertical-align: middle !important; margin: 0 9px !important; }
+
+
+/* BLUEYELLOW: group footer labels */
+.sc-footer .sc-container > .sc-footer-tags { display: flex !important; align-items: center !important; gap: 24px !important; }
+.sc-footer .sc-footer-tag { display: inline-flex !important; align-items: center !important; gap: 8px !important; white-space: nowrap !important; }
+.sc-footer .sc-footer-tag i { margin: 0 !important; flex: 0 0 7px !important; }
+
+
+/* BLUEYELLOW: keep footer labels together */
+.sc-footer .sc-container { justify-content: flex-start !important; gap: 0 !important; }
+.sc-footer .sc-container > i { margin: 0 8px 0 auto !important; }
+.sc-footer .sc-container b { margin: 0 7px !important; }
+

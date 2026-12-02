@@ -8,6 +8,7 @@
     "post_init_hook": "post_init_hook",
     "data": [
         "views/mobile_language_selector.xml",
+    "views/signup_purple_layout.xml",
     ],
     "assets": {
         "spreadsheet.o_spreadsheet": [

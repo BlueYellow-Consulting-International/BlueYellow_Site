@@ -183,7 +183,7 @@ HOMEPAGE_ARCH = """<t name="Homepage" t-name="website.homepage">
             <footer class="sc-footer">
                 <div class="sc-container">
                     <span>© 2026 Smart Consulting. All rights reserved.</span>
-                    <span><i></i> Secure <b>·</b> Reliable <b>·</b> Data-driven</span>
+                    <span class="sc-footer-tags"><span class="sc-footer-tag"><i></i> Secure</span><span class="sc-footer-tag"><i></i> Reliable</span><span class="sc-footer-tag"><i></i> Data-driven</span></span>
                 </div>
             </footer>
         </div>
