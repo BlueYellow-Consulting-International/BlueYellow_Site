@@ -1,24 +1,33 @@
 <flectra>
     <template id="signup_purple_layout"
-              inherit_id="web.login_layout"
-              name="Purple Signup Split Layout">
-        <xpath expr="//div[contains(@class, 'container') and contains(@class, 'py-5')]" position="attributes">
-            <attribute name="t-attf-class">container py-5 by-auth-shell {{ 'by-signup-shell' if request.httprequest.path == '/web/signup' else '' }}</attribute>
-        </xpath>
-        <xpath expr="//div[contains(@class, 'card-body')]" position="before">
-            <section t-if="request.httprequest.path == '/web/signup'"
-                     class="by-signup-hero">
+              inherit_id="auth_signup.signup"
+              name="Smart Consulting Signup Hero">
+
+        <xpath expr="//form[contains(@class, 'oe_signup_form')]" position="before">
+            <section class="by-signup-hero">
                 <div class="by-signup-hero-content">
-                    <span class="by-signup-eyebrow">WELCOME TO BLUEYELLOW</span>
-                    <h1>Build something great with us.</h1>
-                    <p>Create your account and bring your work together in one powerful workspace.</p>
-                    <ul>
-                        <li>One place for your work</li>
-                        <li>Simple and secure access</li>
-                        <li>Designed to help you grow</li>
-                    </ul>
+
+                    <div class="by-signup-eyebrow">
+                        <span></span>
+                        SMART CONSULTING
+                    </div>
+
+                    <h1>Build your next chapter with clarity.</h1>
+
+                    <p>
+                        We help businesses turn complex challenges
+                        into meaningful progress.
+                    </p>
+
+                    <div class="by-signup-benefits">
+                        <span>Clear strategy</span>
+                        <span>Confident decisions</span>
+                        <span>Measurable progress</span>
+                    </div>
+
                 </div>
             </section>
         </xpath>
+
     </template>
 </flectra>
