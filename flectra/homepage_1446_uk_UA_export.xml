@@ -1,0 +1,227 @@
+<t name="Homepage" t-name="website.homepage">
+    <t t-call="website.layout">
+        <t t-set="pageName" t-value="'homepage'"/>
+        <div id="wrap" class="oe_structure sc-home">
+            <section class="sc-hero o_colored_level pb0" style="background-image: none;">
+                <div class="sc-container">
+                    <div class="sc-hero-grid">
+
+                        <div class="sc-hero-content">
+                            <div class="sc-badge">
+                                <span class="sc-badge-dot"/>
+                                <span>Сучасне рішення для сучасних консультантів</span>
+                            </div>
+
+                            <h1>Платформа для<br/><span>сучасного консалтингу</span></h1>
+
+                            <p class="sc-description">
+                                Сучасна SaaS-платформа, яка допомагає консультантам,
+                                агенціям та експертам керувати клієнтами, проєктами,
+                                завданнями й аналітикою в одному захищеному місці.
+                            </p>
+
+                            <div class="sc-actions">
+                                <a href="/web/login" class="sc-button sc-button-primary">
+                                    Увійти →
+                                </a>
+                                <a href="/web/signup" class="sc-button sc-button-secondary">
+                                    Зареєструватися
+                                </a>
+                            </div>
+
+                            <div class="sc-benefits">
+                                <span><i class="sc-check">✓</i> Безпечно та надійно</span>
+                                <span><i class="sc-check">✓</i> Швидко та ефективно</span>
+                                <span><i class="sc-check">✓</i> На основі даних</span>
+                            </div>
+                        </div>
+
+                        <div class="sc-dashboard-wrap">
+                            <div class="sc-dashboard">
+
+                                <aside class="sc-sidebar">
+                                    <div class="sc-side-brand">
+                                        <span class="sc-brand-mark">S</span>
+                                        <span>Робочий простір</span>
+                                    </div>
+
+                                    <div class="sc-side-label">МЕНЮ</div>
+
+                                    <div class="sc-side-item sc-side-active">▦ Dashboard</div>
+                                    <div class="sc-side-item">♙ Clients</div>
+                                    <div class="sc-side-item">▣ Projects</div>
+                                    <div class="sc-side-item">☑ Tasks</div>
+                                    <div class="sc-side-item">▥ Аналітика</div>
+                                    <div class="sc-side-item">⚙ Settings</div>
+
+                                    <div class="sc-side-bottom">
+                                        <span class="sc-avatar">SC</span>
+                                        <span>Smart Consulting<small>Робочий простір</small></span>
+                                    </div>
+                                </aside>
+
+                                <div class="sc-dashboard-main">
+                                    <div class="sc-dashboard-top">
+                                        <div>
+                                            <strong>Панель керування</strong>
+                                            <small>З поверненням до робочого простору</small>
+                                        </div>
+                                        <div class="sc-month">This month ⌄</div>
+                                    </div>
+
+                                    <div class="sc-stat-grid">
+                                        <div class="sc-stat-card">
+                                            <span>Усього клієнтів</span>
+                                            <strong>128</strong>
+                                            <small class="sc-positive">↗ 12% <em>порівняно з минулим місяцем</em></small>
+                                        </div>
+                                        <div class="sc-stat-card">
+                                            <span>Усього проєктів</span>
+                                            <strong>32</strong>
+                                            <small class="sc-positive">↗ 8% <em>порівняно з минулим місяцем</em></small>
+                                        </div>
+                                        <div class="sc-stat-card">
+                                            <span>Загальний дохід</span>
+                                            <strong>$24,560</strong>
+                                            <small class="sc-positive">↗ 18% <em>порівняно з минулим місяцем</em></small>
+                                        </div>
+                                        <div class="sc-stat-card">
+                                            <span>Виконані завдання</span>
+                                            <strong>74%</strong>
+                                            <small class="sc-positive">↗ 5% <em>порівняно з минулим місяцем</em></small>
+                                        </div>
+                                    </div>
+
+                                    <div class="sc-chart-grid">
+                                        <div class="sc-chart-card">
+                                            <div class="sc-card-heading">
+                                                <strong>Огляд доходів</strong>
+                                                <span>Цього року⌄</span>
+                                            </div>
+
+                                            <div class="sc-chart-total">
+                                                $24,560 <small>+18.2%</small>
+                                            </div>
+
+                                            <div class="sc-chart">
+                                                <div class="sc-chart-y">
+                                                    $8k
+                                                    $6k
+                                                    $4k
+                                                    $2k
+                                                    $0
+                                                </div>
+
+                                                <svg viewbox="0 0 520 170" role="img" aria-label="Графік доходів">
+                                                    <defs>
+                                                        <lineargradient id="scChartFill" x1="0" y1="0" x2="0" y2="1">
+                                                            <stop offset="0%" stop-color="#8b5cf6" stop-opacity=".32"/>
+                                                            <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+                                                        </lineargradient>
+                                                    </defs>
+                                                    <path d="M0 132 L45 116 L90 124 L135 88 L180 99 L225 65 L270 80 L315 48 L360 62 L405 28 L450 42 L520 12 L520 170 L0 170 Z" fill="url(#scChartFill)"/>
+                                                    <path d="M0 132 L45 116 L90 124 L135 88 L180 99 L225 65 L270 80 L315 48 L360 62 L405 28 L450 42 L520 12" fill="none" stroke="#9b7bff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                                    <g stroke="#ffffff" stroke-opacity=".08" stroke-dasharray="4 5">
+                                                        <path d="M0 20 H520 M0 57 H520 M0 94 H520 M0 131 H520"/>
+                                                    </g>
+                                                </svg>
+                                            </div>
+
+                                            <div class="sc-chart-months">
+                                                JanFebMar
+                                                AprMayJun
+                                                JulAugSep
+                                                OctNovDec
+                                            </div>
+                                        </div>
+
+                                        <div class="sc-chart-card sc-project-card">
+                                            <div class="sc-card-heading">
+                                                <strong>Статус проєктів</strong>
+                                                <span>•••</span>
+                                            </div>
+
+                                            <div class="sc-ring-wrap">
+                                                <div class="sc-ring">
+                                                    <div>
+                                                        <strong>32</strong>
+                                                        <small>Усього</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="sc-legend">
+                                                <div>
+                                                    <i class="sc-legend-purple"/>
+                                                    <span>Завершено</span>
+                                                    <strong>12 <small>37%</small></strong>
+                                                </div>
+                                                <div>
+                                                    <i class="sc-legend-blue"/>
+                                                    <span>У процесі</span>
+                                                    <strong>14 <small>44%</small></strong>
+                                                </div>
+                                                <div>
+                                                    <i class="sc-legend-orange"/>
+                                                    <span>Призупинено</span>
+                                                    <strong>6 <small>19%</small></strong>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sc-glow"/>
+                        </div>
+
+                    </div>
+                </div>
+            </section><section class="s_features pb32 o_colored_level pt0" data-snippet="s_features" data-name="Features" style="background-image: none;">
+        <div class="container">
+            <div class="row o_grid_mode" data-row-count="7" style="column-gap: 28px;">
+                <div class="text-center o_colored_level shadow o_grid_item g-col-lg-4 g-height-7 col-lg-4" style="box-shadow: rgba(0, 0, 0, 0.16) 0px 16px 48px 0px !important; grid-area: 1 / 1 / 8 / 5; z-index: 1;">
+                    <i class="fa fa-user rounded m-3 bg-o-color-1 fa-2x"/>
+                    <h3>
+Управління клієнтами
+
+</h3>
+                    <p>
+Керуйте інформацією про клієнтів, спілкуванням і взаєминами в одному місці.
+
+</p>
+                </div>
+                <div class="text-center o_colored_level shadow o_grid_item g-col-lg-4 g-height-7 col-lg-4" style="box-shadow: rgba(0, 0, 0, 0.16) 0px 16px 48px 0px !important; grid-area: 1 / 5 / 8 / 9; z-index: 2;">
+                    <i class="fa fa-line-chart rounded m-3 text-o-color-5 bg-o-color-1 fa-2x"/>
+                    <h3>
+Аналітика
+
+</h3>
+                    <p>
+Відстежуйте результати діяльності компанії за допомогою зрозумілих звітів і корисної аналітики.
+
+</p>
+                </div>
+                <div class="text-center o_colored_level o_grid_item g-col-lg-4 g-height-7 col-lg-4" style="grid-area: 1 / 9 / 8 / 13; z-index: 3;">
+                    <i class="fa fa-tasks rounded m-3 bg-o-color-1 fa-2x"/>
+                    <h3>
+Управління проєктами
+
+</h3>
+                    <p>
+Організовуйте проєкти, завдання, терміни та відстежуйте прогрес команди в одному робочому просторі.
+
+</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <footer class="sc-footer">
+                <div class="sc-container">
+                    <span>© 2026 Smart Consulting. Усі права захищено.</span>
+                    <span><i/> Безпечно <b>·</b> Надійно <b>·</b> Data-driven</span>
+                </div>
+            </footer>
+        </div>
+    </t>
+</t>
