@@ -178,7 +178,7 @@
                 </div>
             </section><section class="s_features pb32 o_colored_level pt0" data-snippet="s_features" data-name="Features" style="background-image: none;">
         <div class="container">
-            <div class="row o_grid_mode" data-row-count="7" style="column-gap: 28px;">
+            <div class="row o_grid_mode" data-row-count="7" style="column-gap: 28px; row-gap: 16px;">
                 <div class="text-center o_colored_level shadow o_grid_item g-col-lg-4 g-height-7 col-lg-4" style="box-shadow: rgba(0, 0, 0, 0.16) 0px 16px 48px 0px !important; grid-area: 1 / 1 / 8 / 5; z-index: 1;">
                     <i class="fa fa-user rounded m-3 bg-o-color-1 fa-2x"/>
                     <h3>
