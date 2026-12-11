@@ -16,6 +16,7 @@
         ],
         "web.assets_backend": [
             "theme_blueyellow/static/src/scss/backend.scss",
+            "theme_blueyellow/static/src/scss/discuss_dark_glass.scss",
         ],
         "web.assets_frontend": [
             "theme_blueyellow/static/src/scss/theme.scss",
