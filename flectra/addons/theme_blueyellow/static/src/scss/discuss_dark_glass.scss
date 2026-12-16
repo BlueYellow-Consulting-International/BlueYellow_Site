@@ -21,3 +21,9 @@
 .o-mail-Discuss .o-mail-Composer-coreMain > .d-flex.bg-view.border.rounded-3 { border-radius: 16px !important; }
 .o-mail-Discuss .o-mail-Composer-coreMain { background: transparent !important; }
 .o-mail-Discuss .o-mail-DiscussSidebarChannel.o-active { box-shadow: none !important; }
+
+/* Discuss channel button — consistent dark theme */
+.o-mail-Discuss .o-mail-DiscussSidebarChannel.btn.btn-secondary { color: #cbd7e8 !important; background: transparent !important; }
+.o-mail-Discuss .o-mail-DiscussSidebarChannel.btn.btn-secondary.o-active { color: #fff !important; background: rgba(37,99,235,.28) !important; border-radius: 11px !important; box-shadow: none !important; }
+
+.o-mail-Discuss .o-mail-DiscussSidebar-item.o-active { box-shadow: none !important; }
