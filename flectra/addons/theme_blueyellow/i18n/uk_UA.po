@@ -1,0 +1,51 @@
+# Translation of Flectra Server.
+msgid ""
+msgstr ""
+"Language: uk_UA\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#. module: theme_blueyellow
+#: model_terms:theme.ir.ui.view,arch:theme_blueyellow.signup_purple_layout
+msgid "Build your next chapter with clarity."
+msgstr "Будуйте наступний етап свого бізнесу впевнено."
+
+#. module: theme_blueyellow
+#: model_terms:theme.ir.ui.view,arch:theme_blueyellow.signup_purple_layout
+msgid "We help businesses turn complex challenges into meaningful progress."
+msgstr ""
+"Ми допомагаємо бізнесу перетворювати складні виклики на реальний прогрес."
+
+#. module: theme_blueyellow
+#: model_terms:theme.ir.ui.view,arch:theme_blueyellow.signup_purple_layout
+msgid "Clear strategy"
+msgstr "Чітка стратегія"
+
+#. module: theme_blueyellow
+#: model_terms:theme.ir.ui.view,arch:theme_blueyellow.signup_purple_layout
+msgid "Confident decisions"
+msgstr "Впевнені рішення"
+
+#. module: theme_blueyellow
+#: model_terms:theme.ir.ui.view,arch:theme_blueyellow.signup_purple_layout
+msgid "Measurable progress"
+msgstr "Вимірюваний прогрес"
+
+#. module: theme_blueyellow
+#: model_terms:theme.ir.ui.view,arch:theme_blueyellow.signup_purple_layout
+msgid ""
+"We help businesses turn complex challenges\n"
+"                        into meaningful progress."
+msgstr ""
+"Ми допомагаємо бізнесу перетворювати складні виклики на реальний прогрес."
+
+#. module: theme_blueyellow
+#: model_terms:theme.ir.ui.view,arch:theme_blueyellow.signup_purple_layout
+msgid ""
+"<span>Clear strategy</span>\n"
+"                        <span>Confident decisions</span>\n"
+"                        <span>Measurable progress</span>"
+msgstr ""
+"<span>Чітка стратегія</span>\n"
+"                        <span>Впевнені рішення</span>\n"
+"                        <span>Вимірюваний прогрес</span>"
