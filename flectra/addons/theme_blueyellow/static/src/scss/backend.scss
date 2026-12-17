@@ -239,3 +239,6 @@ body .o_web_client .o_main_navbar .o_menu_sections .show .dropdown-toggle {
         border-color: rgba(91, 163, 239, 0.3) !important;
     }
 }
+
+/* SKILLS: align ADD buttons with row action buttons */
+tr.o_group_header .btn { margin-right: 9px !important; }

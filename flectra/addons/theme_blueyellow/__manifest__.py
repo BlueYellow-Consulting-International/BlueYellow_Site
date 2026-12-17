@@ -4,7 +4,7 @@
     "summary": "Blue and yellow branding for the website frontend.",
     "version": "3.0.1.4.9",
     "category": "Theme/Website",
-    "depends": ["website", "web_flectra", "spreadsheet"],
+    "depends": ["website", "web_flectra", "spreadsheet", "hr_skills"],
     "post_init_hook": "post_init_hook",
     "data": [
         "views/mobile_language_selector.xml",
@@ -16,6 +16,7 @@
         ],
         "web.assets_backend": [
             "theme_blueyellow/static/src/scss/backend.scss",
+            "theme_blueyellow/static/src/xml/*.xml",
             "theme_blueyellow/static/src/scss/discuss_dark_glass.scss",
         ],
         "web.assets_frontend": [
